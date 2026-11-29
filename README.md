@@ -31,9 +31,10 @@ Portfólio pessoal de **Fábio Alexsander**, desenvolvedor front-end júnior em 
 
 | Projeto | Tecnologias | Demo | Código |
 |---|---|---|---|
-| iPhone 17 Pro — Landing Page | React, Tailwind | [Ver](https://fabioalx29.github.io/Projeto-React-Tailwind/) | [GitHub](https://github.com/Fabioalx29/Projeto-React-Tailwind) |
+| Atlas — Planejador de Viagens | React, TypeScript, Tailwind, React Leaflet, Open-Meteo, Vite | [Ver](https://fabioalx29.github.io/Projeto-Atlas/) | [GitHub](https://github.com/Fabioalx29/Projeto-Atlas) |
 | Hamburgueria do Dev | React, Tailwind, JavaScript | [Ver](https://fabioalx29.github.io/Projeto-Hamburgueria/) | [GitHub](https://github.com/Fabioalx29/Projeto-Hamburgueria) |
 | Weatherly — Previsão do Tempo | React, TypeScript, Tailwind, Recharts | [Ver](https://fabioalx29.github.io/Projeto-Clima-/) | [GitHub](https://github.com/Fabioalx29/Projeto-Clima-) |
+| Architecture 3D — Estúdio de Arquitetura | React, TypeScript, Vite, Tailwind, Motion, i18next | [Ver](https://fabioalx29.github.io/Architecture-3D/) | [GitHub](https://github.com/Fabioalx29/Architecture-3D) |
 
 ## Estrutura do projeto
 
@@ -80,6 +81,7 @@ Depois acesse `http://localhost:8000`.
 - **Cores e temas:** são variáveis CSS (`--c-bg`, `--c-accent` etc.) no início do `<style>` do `index.html`.
 - **Número do WhatsApp:** constante `WHATSAPP_NUMBER` no `script.js` (código do país + DDD + número, só dígitos).
 - **Currículo:** substitua o PDF em `public/` mantendo o nome `Curriculo-Fabio-Alexsander.pdf`.
+- **Projetos em destaque:** além desta tabela, adicione o novo projeto nos cartões do `index.html` e nas traduções do `script.js`.
 
 ## Contato
 
