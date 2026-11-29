@@ -94,6 +94,23 @@ const translations = {
     ja: '個人プロジェクト。ライト/ダークテーマ対応のレスポンシブレイアウトから、API連携、GitHub Pagesへのデプロイまで担当しました。',
   },
 
+  // Projeto 4 (Architecture 3D)
+  'p4.what': {
+    pt: 'Site de um estúdio de arquitetura com casas, torres e edifícios públicos. A navegação é editorial e as fotografias são o centro da experiência.',
+    en: 'A website for an architecture studio featuring houses, towers and public buildings. The navigation is editorial and photography is at the center of the experience.',
+    ja: '住宅、タワー、公共建築を紹介する建築スタジオのウェブサイトです。ナビゲーションはエディトリアル調で、写真が体験の中心になっています。',
+  },
+  'p4.how': {
+    pt: 'Desenvolvi com React 19, TypeScript e Vite, com estilos em Tailwind CSS 4. As rotas usam React Router e as animações usam Motion, com revelações de imagem e transições de página suaves. O conteúdo está traduzido em português, inglês e japonês com i18next.',
+    en: 'I built it with React 19, TypeScript and Vite, with styles in Tailwind CSS 4. Routing uses React Router and animations use Motion, with image reveals and smooth page transitions. The content is translated into Portuguese, English and Japanese with i18next.',
+    ja: 'React 19、TypeScript、Viteで開発し、スタイリングにはTailwind CSS 4を使用しました。ルーティングにはReact Router、アニメーションにはMotionを使い、画像のリビールやスムーズなページ遷移を実装しています。コンテンツはi18nextでポルトガル語、英語、日本語に翻訳されています。',
+  },
+  'p4.role': {
+    pt: 'Projeto individual, do design visual à implementação.',
+    en: 'Solo project, from visual design to implementation.',
+    ja: '個人プロジェクト。ビジュアルデザインから実装まで担当しました。',
+  },
+
   'tech.heading': { pt: 'Tecnologias', en: 'Technologies', ja: '技術' },
   'tech.devTitle': { pt: 'Desenvolvimento', en: 'Development', ja: '開発' },
   'tech.devDesc': {
